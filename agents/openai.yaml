@@ -1,0 +1,4 @@
+interface:
+  display_name: Genesis
+  short_description: Plan, build and verify a project from idea to release
+  default_prompt: Use $genesis to turn a product idea or an existing project into a phased delivery plan with traceable requirements, acceptance checks and release evidence. Respond in my language.

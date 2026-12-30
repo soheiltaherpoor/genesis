@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stp-genesis"
+version = "1.0.0"
+description = "Project checkpoints, dependency tracking and acceptance evidence"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+stp-genesis = "stp_genesis.project:cli"
+
+[tool.setuptools]
+packages = ["stp_genesis"]
+package-dir = {stp_genesis = "scripts"}
